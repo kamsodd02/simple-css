@@ -1,0 +1,64 @@
+
+h1{
+    color: darkblue; /* Dark blue text color */
+    padding: 5px; /* Some padding */
+    text-align: left; /* Centered text */
+    font-size: 24px; /* Larger font size */
+}
+
+body {
+    background-color: lightblue; /* Light gray background */
+    margin-top: 50; /* Remove default margin */
+    padding: 100px; /* Add padding around the content */
+
+
+
+}
+
+p {
+    color: purple; /* Dark green text color */
+    font-size: 18px; /* Slightly larger font size */
+    line-height: 1.5; /* Increased line height for readability */
+}
+    
+nav {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    padding: 10px; /* Padding around the navigation */
+    margin-right: 30px;
+    z-index: 1000; /* Ensure it stays on top */
+}
+
+a {
+    color: green; /* Dark red link color */
+    text-decoration: none; /* Remove underline from links */
+}
+
+a:hover {
+    color: darkred; /* Dark red link color on hover */
+    text-decoration: underline; /* Underline links on hover */
+}
+
+#heading {
+    text-align: center; /* Centered heading */
+    font-size: 36px; /* Larger font size for the heading */
+    color: lime; /* Dark blue color for the heading */
+    margin-bottom: 20px; /* Space below the heading */
+}
+
+.mide {
+    text-align: left;
+    color: brown;
+}
+
+.loud {
+    text-align: left;
+    color: black;
+}
+
+* {
+    font-size: large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: uppercase;
+}
